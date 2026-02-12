@@ -1,0 +1,200 @@
+Prompt:
+
+Create a modern, interactive personal portfolio website for a Data Scientist named Govind Shaji Pillai.
+
+🎨 Design Requirements
+
+Clean, futuristic AI/ML theme
+
+Dark mode default (deep navy or black background)
+
+Accent colors: electric blue + neon purple gradients
+
+Glassmorphism cards
+
+Smooth scroll animations
+
+Floating animated elements in background (subtle neural network lines, data nodes, binary particles)
+
+Include “floating target-style” animation elements (soft circular radar-like rings that move slowly in background)
+
+Responsive for mobile + desktop
+
+Minimal but premium look (similar to modern AI startups)
+
+🧠 Hero Section
+
+Include:
+
+Name: Govind Shaji Pillai
+
+Title: “Data Scientist | ML Engineer | AI Enthusiast”
+
+Short tagline:
+“Transforming data into intelligent solutions through Machine Learning, Computer Vision, and Cloud Technologies.”
+
+Add:
+
+Animated typing effect for roles (Data Scientist → ML Engineer → AI Developer)
+
+CTA buttons:
+
+View Projects
+
+Download Resume
+
+Contact Me
+
+Background:
+
+Abstract AI brain or neural network illustration (generic AI/ML style image)
+
+Floating glowing target rings behind profile section
+
+👨‍💻 About Section
+
+Short professional summary:
+
+B.Tech in Electronics & Computer Engineering (2024)
+
+Strong in Python, SQL, ML, Data Analytics
+
+Experience in ML model building, EDA, NLP, Computer Vision
+
+Currently working as Project Management Trainee
+
+Focused on building scalable AI-driven solutions
+
+Add subtle animated infographic icons (cloud, neural network, analytics chart).
+
+🚀 Projects Section (Highlight Cards with Hover Effects)
+1️⃣ IPL Data Analysis
+
+Tech: Python, Pandas, NumPy, Matplotlib
+
+Performed EDA across 16 seasons
+
+Feature engineering for performance stability
+
+Insights on chasing vs defending bias
+Include analytics-themed background image.
+
+2️⃣ Food Image Analysis & Recipe Generator
+
+Tech: TensorFlow, EfficientNet-B1, NLP (T5)
+
+85% classification accuracy
+
+CNN-based food detection
+
+Recipe generation using NLP
+Add subtle AI/vision-related image.
+
+3️⃣ Northwind Data Analysis
+
+Tech: Power BI, DAX
+
+Built interactive dashboards
+
+Identified 40% higher Q4 sales trend
+
+Each project card:
+
+Glow on hover
+
+Expand animation
+
+GitHub link button
+
+🛠 Skills Section (Animated Grid)
+
+Languages:
+
+Python
+
+SQL
+
+C++
+
+Libraries:
+
+Pandas
+
+NumPy
+
+scikit-learn
+
+TensorFlow
+
+PyTorch
+
+OpenCV
+
+Tools:
+
+GCP
+
+Docker
+
+Kubernetes
+
+Power BI
+
+Use:
+
+Circular animated skill indicators
+
+Floating orbit-style animation around skill categories
+
+📊 Interactive Section (Optional but recommended)
+
+Add:
+
+Animated ML model pipeline diagram
+
+Floating data visualization elements
+
+Mini animated dashboard UI mock
+
+📞 Contact Section
+
+Email: pillaigovind02@gmail.com
+
+Phone: 7506120883
+
+LinkedIn
+
+GitHub
+
+Include glowing button animations.
+
+⚙️ Technical Implementation
+
+Use React + Tailwind CSS
+
+Use Framer Motion for animations
+
+Use Three.js or particles.js for background floating elements
+
+Smooth scrolling navigation
+
+SEO optimized
+
+Fast loading
+
+🎯 Extra Creative Touch
+
+Add:
+
+Subtle cursor glow effect
+
+Floating radar/target rings animation in hero background
+
+Animated neural network lines connecting dots in background
+
+Smooth fade-in on scroll
+
+End result should feel like:
+“AI Startup meets Personal Brand”
+
+Make it visually impressive but professional.
